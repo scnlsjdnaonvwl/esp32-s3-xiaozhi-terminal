@@ -1,0 +1,17 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+  usb:
+    dependencies: []
+    source:
+      path: components/usb
+      type: local
+    version: 1.5.0
+direct_dependencies:
+- idf
+- usb
+manifest_hash: 4bc9a3c53f605a306914661e0d4a7dc2776f77cb1910e0a791bd7dc58d458bba
+target: esp32s3
+version: 3.0.0

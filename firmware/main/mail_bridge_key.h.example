@@ -1,0 +1,4 @@
+#pragma once
+
+/* Copy to mail_bridge_key.h and set a local random 64-digit lowercase hex key. */
+#define MAIL_BRIDGE_KEY "replace-with-your-local-64-hex-digit-key"

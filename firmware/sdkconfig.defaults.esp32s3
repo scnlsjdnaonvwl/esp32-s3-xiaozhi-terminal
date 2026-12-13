@@ -1,0 +1,3 @@
+# RMT options used on the prototype's final build.
+CONFIG_WIFI_RMT_IRAM_OPT=n
+CONFIG_WIFI_RMT_RX_IRAM_OPT=n

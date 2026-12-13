@@ -1,0 +1,10 @@
+# Name,     Type, SubType, Offset,   Size,     Flags
+nvs,        data, nvs,     0x9000,   0x6000,
+phy_init,   data, phy,     0xF000,   0x1000,
+factory,    app,  factory, 0x10000,  0x300000,
+voice_data, data, 0x41,    0x310000, 0x300000,
+model,      data, spiffs,  0x610000, 0x100000,
+# Crash metadata/stacks only; no full heap capture or camera/voice recording.
+coredump,   data, coredump,0xFB0000, 0x40000,
+# Reserved for the earlier self-test; RGB web control does not access it.
+board_test, data, 0x40,    0xFF0000, 0x10000,

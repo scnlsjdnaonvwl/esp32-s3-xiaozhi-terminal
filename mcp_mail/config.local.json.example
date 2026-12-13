@@ -1,0 +1,11 @@
+{
+  "sender": "owner@example.com",
+  "smtp_authorization_code": "",
+  "smtp_host": "smtp.qq.com",
+  "smtp_port": 465,
+  "board_url": "auto",
+  "board_device_id": "",
+  "board_key": "",
+  "mcp_endpoint": "",
+  "contacts_file": "contacts.json"
+}

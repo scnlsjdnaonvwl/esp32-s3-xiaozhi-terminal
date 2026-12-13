@@ -1,0 +1,25 @@
+{
+  "phrase": "你好，小智",
+  "commit": "1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842",
+  "model": "wn9_nihaoxiaozhi_tts",
+  "files": [
+    {
+      "file": "components\\esp-sr\\model\\wakenet_model\\wn9_nihaoxiaozhi_tts\\_MODEL_INFO_",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/wakenet_model/wn9_nihaoxiaozhi_tts/_MODEL_INFO_",
+      "bytes": 44,
+      "sha256": "058c04f027862ab745c056b8c8d896396b1cf871e0a8098537610f1a0e16a108"
+    },
+    {
+      "file": "components\\esp-sr\\model\\wakenet_model\\wn9_nihaoxiaozhi_tts\\wn9_data",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/wakenet_model/wn9_nihaoxiaozhi_tts/wn9_data",
+      "bytes": 289638,
+      "sha256": "3bd2998013971a5999ca024745bf282381ce93c1ac79468a674abfe3d91399d8"
+    },
+    {
+      "file": "components\\esp-sr\\model\\wakenet_model\\wn9_nihaoxiaozhi_tts\\wn9_index",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/wakenet_model/wn9_nihaoxiaozhi_tts/wn9_index",
+      "bytes": 1200,
+      "sha256": "b463a5051d01bddc1f5723cddc8f3d5f11a6c750106694ca4aa0c8fdc235032c"
+    }
+  ]
+}

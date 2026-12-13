@@ -1,0 +1,26 @@
+[
+  {
+    "name": "usb",
+    "version": "1.5.0",
+    "source": "https://components.espressif.com/components/espressif/usb/versions/1.5.0/readme",
+    "download": "https://components.espressif.com/api/downloads/?object_type=component&object_id=f54e82e6-be71-4e35-98cb-a5983252f95b",
+    "archive_bytes": 159579,
+    "archive_sha256": "cfb85561c930769419ef09f4f856ed6be6a581b2bebd742a811a2a4e6bcda903"
+  },
+  {
+    "name": "usb_host_uvc",
+    "version": "2.5.2",
+    "source": "https://components.espressif.com/components/espressif/usb_host_uvc/versions/2.5.2/readme",
+    "download": "https://components.espressif.com/api/downloads/?object_type=component&object_id=2ac96611-ca88-47b3-bbeb-408b3ecbfe5f",
+    "archive_bytes": 386768,
+    "archive_sha256": "0f6ad23194e5496ea8b15957e1a2de86c9f67230c7d126ce181908f92a3b9764"
+  },
+  {
+    "name": "esp_jpeg",
+    "version": "1.3.1",
+    "source": "https://components.espressif.com/components/espressif/esp_jpeg/versions/1.3.1/readme",
+    "download": "https://components.espressif.com/api/downloads/?object_type=component&object_id=64a7c4fb-8c0e-4fdb-89b7-37759ff6ca27",
+    "archive_bytes": 150138,
+    "archive_sha256": "b31109b55a235df8045f7103b627c414f3dfba9c41250db7f93a59ee9c6de0e8"
+  }
+]

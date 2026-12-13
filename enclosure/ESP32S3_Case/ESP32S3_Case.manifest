@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "ESP32-S3 enclosure",
+  "description": {
+    "": "Flat-top carrier enclosure with selective ESP32 access, PCB retainers and speaker mount",
+    "zh-CN": "ESP32-S3 底板外壳：平顶上盖、核心板必要开口、PCB 限位柱和喇叭安装位"
+  },
+  "version": "1.4.0",
+  "supportedOS": "windows|mac",
+  "runOnStartup": false,
+  "editEnabled": true
+}

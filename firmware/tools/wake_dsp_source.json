@@ -1,0 +1,8 @@
+{
+  "url": "https://codeload.github.com/espressif/esp-dsp/zip/948115bdad08c110a467cb4f90b48ecefd9fe473",
+  "tag": "v1.4.14",
+  "commit": "948115bdad08c110a467cb4f90b48ecefd9fe473",
+  "archive_bytes": 1244287,
+  "archive_sha256": "0e968806b13b0b1c7263cf8d60e7cec5fc56b75500dda2247797fd11eef0df6a",
+  "sr_local_compatibility": "IDF6 json renamed cjson; DSP uses local pinned esp-dsp"
+}

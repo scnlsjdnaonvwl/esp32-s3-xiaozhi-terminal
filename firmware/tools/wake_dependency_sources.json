@@ -1,0 +1,421 @@
+{
+  "repository": "espressif/esp-sr",
+  "commit": "1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842",
+  "tag": "v2.0.0",
+  "files": [
+    {
+      "file": "components\\esp-sr\\CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/CMakeLists.txt",
+      "bytes": 6403,
+      "sha256": "c87d6515d2e155cac5249e65f4e609dbdfc32c72168d73f8e7ea533d72de57fa"
+    },
+    {
+      "file": "components\\esp-sr\\Kconfig.projbuild",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/Kconfig.projbuild",
+      "bytes": 83092,
+      "sha256": "0d336999e4dfaa92cea01a2b090468e9114339a8a630ddb60ca15229dc5c8b6e"
+    },
+    {
+      "file": "components\\esp-sr\\LICENSE",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/LICENSE",
+      "bytes": 1187,
+      "sha256": "7d916fb00bc0742c47cafb0d0144b67f826d76779730b1cb8796045ea6ba1b9a"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\esp32s3\\libesp_tts_chinese.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/esp32s3/libesp_tts_chinese.a",
+      "bytes": 1546404,
+      "sha256": "7034c1075a464ae355eb4452d267e27831ecb519bf4629b85464be03796819f3"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\esp32s3\\libvoice_set_xiaole.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/esp32s3/libvoice_set_xiaole.a",
+      "bytes": 4548092,
+      "sha256": "3cf241ca026f7497fec3ea961e83a7e7ccdfc7fa5440811be5e71ebc964fb08e"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\include\\esp_tts.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/include/esp_tts.h",
+      "bytes": 3948,
+      "sha256": "ef925074e8b8da7a7149a04f3a09cc14899a5415643a47a18dc80bbe270e3a4a"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\include\\esp_tts_parser.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/include/esp_tts_parser.h",
+      "bytes": 668,
+      "sha256": "9c5cbe71ee2c2a118e9a1e38c995b990c31315d292731657799b604fd5893447"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\include\\esp_tts_player.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/include/esp_tts_player.h",
+      "bytes": 1914,
+      "sha256": "5aa2ce687931f01cb5ba3788e8a9e37df6d6167d73abc108b9c4fc6a80b9112e"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\include\\esp_tts_stretcher.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/include/esp_tts_stretcher.h",
+      "bytes": 1952,
+      "sha256": "0bafed0ec872724908254c16b702adc416acfb2e73d431d89fe90b66c2391682"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\include\\esp_tts_voice.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/include/esp_tts_voice.h",
+      "bytes": 915,
+      "sha256": "ab4fac4f6b357a81bd59f91dfa96be479f22324d54e3923f4bef61f97530c6f9"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\include\\esp_tts_voice_template.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/include/esp_tts_voice_template.h",
+      "bytes": 90,
+      "sha256": "d3e6aebae238a76c55445de63ba93a5d592575e4c6bb5bd9969ddcdb1fcf3bcd"
+    },
+    {
+      "file": "components\\esp-sr\\esp-tts\\esp_tts_chinese\\include\\esp_tts_voice_xiaole.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/esp-tts/esp_tts_chinese/include/esp_tts_voice_xiaole.h",
+      "bytes": 88,
+      "sha256": "b7b9610f9ba1beac20eb0d58ef6b942e3b9099ee8bedb0622b0d4bef5e77e4ae"
+    },
+    {
+      "file": "components\\esp-sr\\idf_component.yml",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/idf_component.yml",
+      "bytes": 275,
+      "sha256": "8875632f6b9915ed0039389a152cfd3df6b4d7df4e5cffa29d238476ffe155d2"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\c_speech_features_config.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/c_speech_features_config.h",
+      "bytes": 596,
+      "sha256": "905b0469ccfd4f0f97f66566837c85b4470699e624f5c963bd0b2c6736b95394"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\dl_lib.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/dl_lib.h",
+      "bytes": 16837,
+      "sha256": "8afaa38d0f176eeb53e361bde387669bccacfe08732b1a8a59699ccbdd1c5cfb"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\dl_lib_coefgetter_if.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/dl_lib_coefgetter_if.h",
+      "bytes": 3057,
+      "sha256": "24bd85c23504c2e0d81fa7deb1328c3be0e560e7a43cddf205f7b91b9d79d414"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\dl_lib_conv_queue.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/dl_lib_conv_queue.h",
+      "bytes": 6883,
+      "sha256": "3e8e080d36413f8ef7502a1daceb382d61133bb3d6f7e7ba76b3c3bd3a8ac31d"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\dl_lib_convq8_queue.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/dl_lib_convq8_queue.h",
+      "bytes": 13581,
+      "sha256": "a0b0d7bd343154d9a3974d4ad58c81ada8a5c4cc82d5384d14479f28aaa6809c"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\dl_lib_convq_queue.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/dl_lib_convq_queue.h",
+      "bytes": 16782,
+      "sha256": "ce5c2936ed34faf5d559ff90172d82d356ab5ab41da66c5cc37773c2d9b60285"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\dl_lib_matrix.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/dl_lib_matrix.h",
+      "bytes": 8325,
+      "sha256": "b6153c4a294dc5a903f1e5cabe4df672ec1b67f0f205d0e7cd9f208b917832c1"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\dl_lib_matrixq.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/dl_lib_matrixq.h",
+      "bytes": 15957,
+      "sha256": "6426bbb51eb639b4aede6fa0a16c7808e46a1d6ac1a1f79a08139b56d99bf58c"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\dl_lib_matrixq8.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/dl_lib_matrixq8.h",
+      "bytes": 2225,
+      "sha256": "ff69a2680fb5edcff252d7fbfc34ede7d42f47991b078523427eeb30ed11a57e"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_aec.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_aec.h",
+      "bytes": 3719,
+      "sha256": "6330c2e790f6dd76a0f5c984d05e272de6a5635468a488629b5434b7326f4b90"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_afe_aec.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_afe_aec.h",
+      "bytes": 2531,
+      "sha256": "f99214243a95536e20d71dc13d4a7ee9b91c1414e5f54195c7184628ca2d655e"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_afe_config.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_afe_config.h",
+      "bytes": 11639,
+      "sha256": "a2d45c5ae77e220971bc2a136dcef88c3541117ac4415492b6d40697ed277dbc"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_afe_sr_iface.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_afe_sr_iface.h",
+      "bytes": 8998,
+      "sha256": "f75bfef4484d86773cb8923517d5a772ed978ab875d054cf08378160cdf8780b"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_afe_sr_models.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_afe_sr_models.h",
+      "bytes": 190,
+      "sha256": "ecec7a7d28458924f2a08769acd391aeda0f3215ff1f3e2dbf27fcc39db48c7f"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_agc.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_agc.h",
+      "bytes": 1839,
+      "sha256": "e013b9b2f21cb2c78557e4a60f5671ea4f81033c4eeba8b12bee2efce8c3d4d6"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_mase.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_mase.h",
+      "bytes": 2608,
+      "sha256": "21a54855f93da9dbfea0af8491099e6899bcb10ab606d2042190e93f81f601d4"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_mfcc_iface.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_mfcc_iface.h",
+      "bytes": 3665,
+      "sha256": "05ebf3588748a24bb431691ad9489a8435a6309b20e3fe98238ee32dca6f3c96"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_mfcc_models.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_mfcc_models.h",
+      "bytes": 949,
+      "sha256": "8e71733f40c7e8fc8ffc1f9652f03303c1510110e05a7c5fda8deeb680cfcaea"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_mn_iface.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_mn_iface.h",
+      "bytes": 7908,
+      "sha256": "97aa1e07b14944f845c532f6d7b31705f5371442016556a0528428acdec6c83f"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_mn_models.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_mn_models.h",
+      "bytes": 1575,
+      "sha256": "87de5c35fce529c735ff93b961bf1643db09647608078fc78a1ac2dfab90d97e"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_ns.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_ns.h",
+      "bytes": 2263,
+      "sha256": "c027230ab1145cd5eb025e8e5ebc4ea7495597cbc41de94b133c9cc8d6ae99b2"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_nsn_iface.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_nsn_iface.h",
+      "bytes": 2109,
+      "sha256": "104e5aec56cebf539216e84ebce2b7aa513c869eecf5a9d6f396405b8e34ad02"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_nsn_models.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_nsn_models.h",
+      "bytes": 331,
+      "sha256": "2efd1759a084c5bd441d30e3e50c8afc760498e441dedb29ad0503668bc22502"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_speech_features.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_speech_features.h",
+      "bytes": 1762,
+      "sha256": "7a919290bb812e59175667870eb0f76ff05977c1afe482d0ad2bc6f06540b886"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_sr_webrtc.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_sr_webrtc.h",
+      "bytes": 2537,
+      "sha256": "1d319609af7904198bc5b4f58d751b5a226897a329dfc0360eba7ea889ebcc7e"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_vad.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_vad.h",
+      "bytes": 5075,
+      "sha256": "afa170ef12dac8eab504055ba8b38a9bfc9c4f41d6aec8fe3268f8ac0d46cf4b"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_vadn_iface.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_vadn_iface.h",
+      "bytes": 5340,
+      "sha256": "58743f6ca437ec00cbffc74f82a93c0dc0b094cf515086468fc234a55075eda4"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_vadn_models.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_vadn_models.h",
+      "bytes": 445,
+      "sha256": "abb2e00fe19d8b283dd21709671301619dfa142d498ce841306aea9900458de3"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_wn_iface.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_wn_iface.h",
+      "bytes": 7402,
+      "sha256": "a9e8740c2eb857109906e418aeefa066ee0c71787a5785b506c032d4b0fe01f2"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\esp_wn_models.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/esp_wn_models.h",
+      "bytes": 3248,
+      "sha256": "b1679144c14f42a8e1c08e2f1940e023e85600d9efe48ea2ee26841214a9fcf9"
+    },
+    {
+      "file": "components\\esp-sr\\include\\esp32s3\\flite_g2p.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/include/esp32s3/flite_g2p.h",
+      "bytes": 496,
+      "sha256": "6b1b018272ee6e3946aec6c0c7c7f45d02cb6885fe71fa8b16c08123f1a8c25e"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libc_speech_features.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libc_speech_features.a",
+      "bytes": 518244,
+      "sha256": "bdeb1a1928c5263ddec97ee7fd62ee82497f87e0f69b64fda74cd1673696828c"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libdl_lib.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libdl_lib.a",
+      "bytes": 3572492,
+      "sha256": "4e448ae0c8424c410bc9ec25f0dd5f2d7f0ce1c8695e884c5956ba3072dd5156"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libesp_audio_front_end.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libesp_audio_front_end.a",
+      "bytes": 353006,
+      "sha256": "b79adadf2e0c1c6729f5a85fc9547b6c9f904c51dbff81d3cb37e9ab8cb5c394"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libesp_audio_processor.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libesp_audio_processor.a",
+      "bytes": 3618630,
+      "sha256": "772732626b62836ed06c7bf502eb78428cd9305a34f23d67e0b6630fd9e73512"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libflite_g2p.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libflite_g2p.a",
+      "bytes": 1950374,
+      "sha256": "1ad8ae88e0cdbedf5391bd114c9bd0d49507a87196d5fdf7d60b5c7627b74bed"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libfst.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libfst.a",
+      "bytes": 456390,
+      "sha256": "a9583109191fc56160609e4292e78cd48f8acd2aaa1c95d52210cc15a2a2ef93"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libhufzip.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libhufzip.a",
+      "bytes": 200032,
+      "sha256": "c359c70690abefabd14ce572e4e3cbdeca7a5f6046b8f7c20774ea95773d8c47"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libmultinet.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libmultinet.a",
+      "bytes": 1849322,
+      "sha256": "c0c4b4c181534db181a2ff97bff5b082d020cebf2c65219d88314266f8161873"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libnsnet.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libnsnet.a",
+      "bytes": 267026,
+      "sha256": "4946c60535158facf1d366ebd3fc5c21650cc5a982be471fb7babe9aae63505f"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libvadnet.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libvadnet.a",
+      "bytes": 123724,
+      "sha256": "6dd522200ab2db3f23d831374e3604253c491cc48e27a3261d2211de66717e95"
+    },
+    {
+      "file": "components\\esp-sr\\lib\\esp32s3\\libwakenet.a",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/lib/esp32s3/libwakenet.a",
+      "bytes": 657772,
+      "sha256": "144378f182b0265de99d2e137e2e8b915ecfe43e62b587c1bca4e265cec2c10f"
+    },
+    {
+      "file": "components\\esp-sr\\model\\movemodel.py",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/movemodel.py",
+      "bytes": 5730,
+      "sha256": "ef121c22dee3f2ecc9e041d00aa4c72b82dfdca2cb746cb32f2d9855acc8888c"
+    },
+    {
+      "file": "components\\esp-sr\\model\\multinet_model\\fst\\commands_cn.txt",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/multinet_model/fst/commands_cn.txt",
+      "bytes": 7298,
+      "sha256": "a516f97ec1a826c7cd8396156857169aa3b73df122596f7854d90b23a15f2252"
+    },
+    {
+      "file": "components\\esp-sr\\model\\multinet_model\\fst\\commands_en.txt",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/multinet_model/fst/commands_en.txt",
+      "bytes": 2350,
+      "sha256": "517b7df8f3471105ae638cd910f4d1c85f9ba7eab9e960aad2c6ca82713ad47e"
+    },
+    {
+      "file": "components\\esp-sr\\model\\multinet_model\\mn5q8_cn\\_MODEL_INFO_",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/multinet_model/mn5q8_cn/_MODEL_INFO_",
+      "bytes": 160,
+      "sha256": "b0092f625bf2489b8243916d36647e12aa6349a6b9dd22972c580ab5fa8bdb9f"
+    },
+    {
+      "file": "components\\esp-sr\\model\\multinet_model\\mn5q8_cn\\mn5q8_data",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/multinet_model/mn5q8_cn/mn5q8_data",
+      "bytes": 2201963,
+      "sha256": "ad8b051c4e995c46b6bbc4c9727d53678aabed1f452afbf2a82bd093317ae8bb"
+    },
+    {
+      "file": "components\\esp-sr\\model\\multinet_model\\mn5q8_cn\\mn5q8_index",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/multinet_model/mn5q8_cn/mn5q8_index",
+      "bytes": 1536,
+      "sha256": "252740046c9383f69c2a7d2da04dd1b1fa8069ba06a20cd4f91fe495bfb26eaa"
+    },
+    {
+      "file": "components\\esp-sr\\model\\pack_model.py",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/model/pack_model.py",
+      "bytes": 3941,
+      "sha256": "2b61699f08e97a53d5c3406d8be9d962042877b674ebc28c3d5b324ee13d389c"
+    },
+    {
+      "file": "components\\esp-sr\\src\\esp_afe_sr_1mic.ref",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/src/esp_afe_sr_1mic.ref",
+      "bytes": 19192,
+      "sha256": "2ded841bfe853bf369baa81bb496b888fa72e99969356d18a337cbf1a6983f6a"
+    },
+    {
+      "file": "components\\esp-sr\\src\\esp_mn_speech_commands.c",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/src/esp_mn_speech_commands.c",
+      "bytes": 13780,
+      "sha256": "57c14f35dc3107db84d038f9e16d560831106698280895d7bae73a7a3cfd7885"
+    },
+    {
+      "file": "components\\esp-sr\\src\\esp_process_sdkconfig.c",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/src/esp_process_sdkconfig.c",
+      "bytes": 33639,
+      "sha256": "201f562996729751e1ad9ec88bc1ad81f51927166bb2131523f8cab3318be812"
+    },
+    {
+      "file": "components\\esp-sr\\src\\include\\esp_mn_speech_commands.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/src/include/esp_mn_speech_commands.h",
+      "bytes": 5548,
+      "sha256": "e1c5e84ebf1f88c7b48ef5ba75aacae13ac580abe735908e7c3f1a185dd05fbb"
+    },
+    {
+      "file": "components\\esp-sr\\src\\include\\esp_process_sdkconfig.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/src/include/esp_process_sdkconfig.h",
+      "bytes": 679,
+      "sha256": "e938d7ef83f895660694d3012390a7dd34fe5fd3328a4cf857692470d1d54ce2"
+    },
+    {
+      "file": "components\\esp-sr\\src\\include\\model_path.h",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/src/include/model_path.h",
+      "bytes": 5005,
+      "sha256": "49321168b5a4bb6f5b075c2180ecc93689b93a61345226ddf836db522e2719dc"
+    },
+    {
+      "file": "components\\esp-sr\\src\\model_path.c",
+      "url": "https://raw.githubusercontent.com/espressif/esp-sr/1c0503e7e2dc5e1ecb2fd3da0a5d7e51e3574842/src/model_path.c",
+      "bytes": 20522,
+      "sha256": "2172995461901c878ac4a27a28b84425c1e0ea6642b6baf64998b5ed88cc99fc"
+    }
+  ]
+}

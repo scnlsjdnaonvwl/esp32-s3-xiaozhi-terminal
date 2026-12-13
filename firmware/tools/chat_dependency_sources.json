@@ -1,0 +1,56 @@
+[
+  {
+    "path": "components/cjson/cJSON.c",
+    "url": "https://raw.githubusercontent.com/DaveGamble/cJSON/v1.7.19/cJSON.c",
+    "bytes": 80399,
+    "sha256": "298581a04a36c0165da4b0aade235c23088cb2faa58651d720ea2f3706ed0b0d"
+  },
+  {
+    "path": "components/cjson/include/cJSON.h",
+    "url": "https://raw.githubusercontent.com/DaveGamble/cJSON/v1.7.19/cJSON.h",
+    "bytes": 16394,
+    "sha256": "25b0145150d500498e4d209cec69c18c42cf818bffcc54690be3b895a2a16dee"
+  },
+  {
+    "path": "components/cjson/LICENSE",
+    "url": "https://raw.githubusercontent.com/DaveGamble/cJSON/v1.7.19/LICENSE",
+    "bytes": 1084,
+    "sha256": "a36dda207c36db5818729c54e7ad4e8b0c6fba847491ba64f372c1a2037b6d5c"
+  },
+  {
+    "path": "components/esp_websocket_client/esp_websocket_client.c",
+    "url": "https://raw.githubusercontent.com/espressif/esp-protocols/master/components/esp_websocket_client/esp_websocket_client.c",
+    "bytes": 73442,
+    "sha256": "c2352ecb011dcfb9762b093bcdef5aa8fc06131380f398ebae381b830bddb999"
+  },
+  {
+    "path": "components/esp_websocket_client/include/esp_websocket_client.h",
+    "url": "https://raw.githubusercontent.com/espressif/esp-protocols/master/components/esp_websocket_client/include/esp_websocket_client.h",
+    "bytes": 25416,
+    "sha256": "382fdce725ff80c15172e2850dcb41702a655857bed76fff7ac4e9c811311cfa"
+  },
+  {
+    "path": "components/esp_websocket_client/CMakeLists.txt",
+    "url": "https://raw.githubusercontent.com/espressif/esp-protocols/master/components/esp_websocket_client/CMakeLists.txt",
+    "bytes": 938,
+    "sha256": "2d26aec8d9f48972e451b7d74c4f2295cd8acd8494e4a33219af6325daf81399"
+  },
+  {
+    "path": "components/esp_websocket_client/Kconfig",
+    "url": "https://raw.githubusercontent.com/espressif/esp-protocols/master/components/esp_websocket_client/Kconfig",
+    "bytes": 2994,
+    "sha256": "336dc4fd94d4ee9786c81ad08f32ddb0271ed16c1f79c282e1d8e13ca86af8c3"
+  },
+  {
+    "path": "components/esp_websocket_client/LICENSE",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "fonts/source/wenquanyi_9pt.bdf",
+    "url": "https://raw.githubusercontent.com/olikraus/u8g2/master/tools/font/bdf/wenquanyi_9pt.bdf",
+    "bytes": 4350329,
+    "sha256": "64a4f048908abdbf38b6b10af5fa2ba3e1dcf1e11151ecdf35b400feed6355dc"
+  }
+]

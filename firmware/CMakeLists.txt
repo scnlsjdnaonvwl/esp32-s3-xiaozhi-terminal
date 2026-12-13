@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+set(IDF_TARGET esp32s3)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(esp32s3_n16r8_test)
+esptool_py_flash_to_partition(flash "voice_data" "${CMAKE_SOURCE_DIR}/voice_data/esp_tts_voice_data_xiaole.dat")

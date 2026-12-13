@@ -1,0 +1,116 @@
+menu "Wi-Fi and RGB web control"
+
+    config APP_WIFI_SSID
+        string "Wi-Fi SSID (2.4 GHz)"
+        default ""
+        help
+            Your router's 2.4 GHz Wi-Fi network name. Maximum 32 UTF-8 bytes.
+            Leave empty to run the local BOOT/RGB controls without Wi-Fi.
+
+    config APP_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            Password of the network above, normally 8 to 63 bytes.
+            Leave empty only for an open network. A 64-digit hexadecimal PSK
+            is also accepted. This value is compiled into the firmware.
+
+endmenu
+
+menu "Voice wake mode"
+    config APP_WAKE_ECHO_DELAY_MS
+        int "Software playback reference delay (ms)"
+        range 0 160
+        default 35
+        help
+            Align post-volume speaker PCM with microphone input for AEC.
+            Initial estimate for the existing 8 x 5ms I2S TX DMA queue.
+            Adjust after physical echo/interrupt testing if needed.
+endmenu
+
+menu "USB-A camera preview"
+    config APP_CAMERA_PREVIEW_FPS
+        int "Maximum decoded preview frames per second"
+        range 1 30
+        default 15
+        help
+            Camera mode is enabled by SW9 or the web page, initially off.
+            Prefer a supported, bandwidth-safe rate near this limit; retry
+            slower advertised rates if opening fails. This also limits local
+            JPEG decoding/display. D-=19, D+=20, VBUS_EN=21,
+            FAULT_N=47. Keep the core native USB2 port empty in host mode.
+endmenu
+
+menu "MAX98357A speaker playback"
+    config APP_SPEAKER_VOLUME
+        int "Initial software speaker volume (percent)"
+        range 0 100
+        default 35
+        help
+            I2S1 output: DIN=GPIO7, BCLK=GPIO15, WS=GPIO16.
+            SW4/SW5 change volume by 10. Initial volume resets on reboot.
+            Cloud Opus audio is converted to 48kHz 16bit stereo PCM.
+endmenu
+
+menu "Xiaozhi text terminal"
+    config APP_XIAOZHI_OTA_URL
+        string "Official device activation/configuration URL"
+        default "https://api.tenclass.net/xiaozhi/ota/"
+        help
+            Used only for device activation and connection configuration.
+            This project never installs the firmware offered by this endpoint.
+endmenu
+
+menu "ST7735S TFT display test"
+
+    config APP_TFT_ENABLE
+        bool "Enable TFT test at startup"
+        default y
+        help
+            1.8-inch ST7735S, 128x160, on SPI2. Same GPIO mapping as the
+            carrier schematic: SCLK=12, MOSI=11, RST=14, DC=13, CS=10.
+            Runs without Wi-Fi. BLK is externally powered, not GPIO-driven.
+
+    config APP_TFT_SPI_MHZ
+        int "SPI clock (MHz)"
+        range 1 20
+        default 12
+        help
+            12 MHz is used for camera preview on the soldered carrier.
+            Use 8 MHz with jumper wires; reduce to 4 MHz for unstable pixels.
+
+    config APP_TFT_X_OFFSET
+        int "Column offset in display RAM"
+        range 0 4
+        default 0
+        help
+            Panel-dependent. Start at 0. Some 128x160 modules need X=2,
+            Y=1. Use the full-screen border to check cropping.
+
+    config APP_TFT_Y_OFFSET
+        int "Row offset in display RAM"
+        range 0 2
+        default 0
+
+    config APP_TFT_BGR
+        bool "Panel uses BGR color order"
+        default n
+        help
+            The owner's tested ST7735S panel uses RGB, so this is disabled.
+            Color order is a fixed board setting; there is no runtime toggle.
+
+    config APP_TFT_INVERT
+        bool "Enable panel inversion (INVON)"
+        default n
+        help
+            Toggle only if black/white and colors appear inverted.
+            This is a panel-specific setting, not a brightness control.
+
+    config APP_TFT_ROTATE_180
+        bool "Rotate all screen content by 180 degrees"
+        default y
+        help
+            Applies through the panel controller to chat, camera, diagnostics
+            and startup/color-test images. Keeps the 128x160 resolution.
+
+endmenu

@@ -1,0 +1,72 @@
+{
+  "pcb_thickness": 1.6,
+  "bottom_thickness": 2.0,
+  "bottom_pin_clearance": 4.0,
+  "pcb_fit_clearance": 0.25,
+  "pcb_edge_stop_above_board": 0.4,
+  "pcb_top_stop_width": 4.0,
+  "pcb_top_stop_depth": 5.0,
+  "outer_margin": 6.0,
+  "wall": 2.0,
+  "lid_thickness": 2.0,
+  "corner_radius": 4.0,
+  "low_cover_clearance_above_pcb": 7.0,
+  "pcb_capture_clearance": 0.35,
+  "module_xy_clearance": 0.5,
+  "core_antenna_clearance": 2.0,
+  "core_shield_relief_depth": 0.6,
+  "screen_size": [
+    35.0,
+    56.0
+  ],
+  "screen_header_to_near_edge": 2.5,
+  "screen_x_offset": 0.0,
+  "screen_pcb_gap": 11.0,
+  "screen_pcb_thickness": 1.6,
+  "screen_lcd_height": 3.3,
+  "screen_window_size": [
+    34.0,
+    46.0
+  ],
+  "screen_window_from_far_edge": 6.0,
+  "screen_window_x_offset": 0.0,
+  "support_gap": 0.4,
+  "core_pcb_gap": 11.0,
+  "core_pcb_thickness": 1.6,
+  "core_component_height": 3.3,
+  "antenna_above_core_pcb": 0.6,
+  "antenna_support_width": 1.2,
+  "microphone_pcb_gap": 11.0,
+  "microphone_pcb_thickness": 1.6,
+  "microphone_body_diameter": 15.0,
+  "microphone_access_diameter": 21.0,
+  "amplifier_size": [
+    20.0,
+    20.4
+  ],
+  "amplifier_pcb_gap": 11.0,
+  "amplifier_pcb_thickness": 1.6,
+  "amplifier_terminal_height": 7.0,
+  "roof_clearance": 1.0,
+  "snap_wall_clearance": 0.25,
+  "snap_hook_reach": 0.70,
+  "snap_vertical_clearance": 0.10,
+  "speaker_extension_center_x": 62.0,
+  "speaker_extension_width": 84.0,
+  "speaker_extension_length": 36.0,
+  "speaker_body_size": [67.0, 30.0, 8.0],
+  "speaker_mount_pitch": [61.0, 24.0],
+  "speaker_mount_slot": [6.0, 5.2],
+  "usb_c_supply_opening": [
+    16.0,
+    9.0
+  ],
+  "usb_a_opening": [
+    20.0,
+    12.0
+  ],
+  "show_reference_components": true,
+  "export_stl_from_fusion": true,
+  "export_step_from_fusion": false,
+  "add_fit_gauge": true
+}

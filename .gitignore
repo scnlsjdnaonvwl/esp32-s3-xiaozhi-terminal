@@ -1,0 +1,14 @@
+/firmware/build/
+/firmware/managed_components/
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+/firmware/.vscode/
+__pycache__/
+*.pyc
+/firmware/main/mail_bridge_key.h
+/firmware/firmware/
+/mcp_mail/.venv/
+/mcp_mail/vendor/
+/mcp_mail/runtime/
+/mcp_mail/config.local.json
+/mcp_mail/contacts.json
