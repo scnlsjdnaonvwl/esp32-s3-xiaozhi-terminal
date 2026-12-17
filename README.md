@@ -53,11 +53,11 @@ Windows 也可使用仓库中的 `idf.ps1`。该脚本可读取现有 ESP-IDF �
 
 归档副本已从干净配置完成 ESP-IDF 6.1 构建。旧开发记录确认了小智连接、语音灯效、摄像头预览与文字邮件。最新版照片附件在源码档案中保留了实现；本次验证未重新连接实板或重新实发邮件。
 
-依赖的许可文件与组件一同归档。公开展示见 [WEN的个人博客](https://scnlsjdnaonvwl.github.io/projects/esp32-s3-xiaozhi-terminal.html)。
+依赖的许可文件与组件一同归档。公开展示见 [WEN的个人博客](https://yancheng-wen.github.io/projects/esp32-s3-xiaozhi-terminal.html)。
 
 ## 开源许可
 
-Copyright © 2026 scnlsjdnaonvwl
+Copyright © 2026 yancheng-wen
 
 - 原创固件、工具、服务代码及配套文档采用 [MIT](LICENSE)。允许使用、修改、再发布和商用，分发代码或其重要部分时须保留版权和许可声明。
 - `hardware/` 和 `enclosure/` 中的原创硬件与外壳设计采用 [CERN-OHL-P-2.0](LICENSE-HARDWARE)，包括原理图、PCB、制板资料、参数化建模脚本及其导出的模型。允许修改、制造和销售产品。分发设计源文件时请保留适用声明并附上许可证，分发修改版时还须注明修改日期和内容。交付产品时应让接收者能查阅适用声明。
