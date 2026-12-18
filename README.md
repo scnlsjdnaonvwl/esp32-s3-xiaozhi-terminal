@@ -53,7 +53,7 @@ Windows 也可使用仓库中的 `idf.ps1`。该脚本可读取现有 ESP-IDF �
 
 归档副本已从干净配置完成 ESP-IDF 6.1 构建。旧开发记录确认了小智连接、语音灯效、摄像头预览与文字邮件。最新版照片附件在源码档案中保留了实现；本次验证未重新连接实板或重新实发邮件。
 
-依赖的许可文件与组件一同归档。公开展示见 [WEN的个人博客](https://yancheng-wen.github.io/projects/esp32-s3-xiaozhi-terminal.html)。
+依赖的许可文件与组件一同归档。公开展示见 [Yancheng_Wen的个人博客](https://yancheng-wen.github.io/projects/esp32-s3-xiaozhi-terminal.html)。
 
 ## 开源许可
 
