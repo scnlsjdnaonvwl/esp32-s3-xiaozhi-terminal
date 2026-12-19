@@ -2,7 +2,7 @@
 
 我用现成的 ESP32-S3 N16R8 核心板、INMP441 麦克风、TFT 和 MAX98357A 功放做了一台可对话的终端，自行设计载板和 3D 打印外壳。载板通过 MCP23017 扩展按键与 LED，给显示、音频和 USB 摄像头提供接口。
 
-![S3 终端的语音、回复与外设流程](docs/architecture.png)
+[![S3 终端的语音、回复与外设流程](docs/architecture.png)](docs/architecture.svg)
 
 ## 对话与外设
 
