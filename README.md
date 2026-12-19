@@ -4,6 +4,8 @@
 
 [![S3 终端的语音、回复与外设流程](docs/architecture.png)](docs/architecture.svg)
 
+[English diagram (SVG)](docs/architecture-en.svg) · [English cover (SVG)](docs/cover-en.svg)
+
 ## 对话与外设
 
 1. 按住 PTT 说话、松开结束录音。固件还支持 WakeNet 板端唤醒和连续接话，播放时可用 PTT 打断。

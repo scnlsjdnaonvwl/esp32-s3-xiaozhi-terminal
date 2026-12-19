@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1030" viewBox="0 0 1640 1030" font-family="Segoe UI, Arial, sans-serif"><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f5f8fc"/><stop offset="1" stop-color="#f5f8fc"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><rect x="30" y="17" width="1" height="1" fill="#d4e3f1"/></pattern></defs><rect width="100%" height="100%" fill="url(#bg)"/><rect width="100%" height="100%" fill="url(#grid)"/>
+<rect x="50" y="45" width="12" height="81" rx="6" fill="#007460" stroke="none" stroke-width="1"/>
+<text x="84.0" y="90" font-size="43" fill="#112e49" font-weight="700">ESP32-S3 Xiaozhi Voice Terminal</text>
+<text x="85.0" y="130" font-size="23" fill="#354e68" font-weight="400">Custom carrier · Local wake word and audio processing · Cloud dialogue · TFT and speaker</text>
+<rect x="1314" y="56" width="274" height="48" rx="24" fill="#e9f1fa" stroke="#99b4ce" stroke-width="2"/>
+<text x="1360.5" y="87.0" font-size="20" fill="#1760ac" font-weight="700">ESP32-S3 · N16R8</text>
+<polyline fill="none" stroke="#99b4ce" stroke-width="2" stroke-linejoin="round" points="50,149 1590,149"/>
+<rect x="50" y="181" width="323" height="553" rx="23" fill="#e9f1fa" stroke="#99b4ce" stroke-width="2"/>
+<text x="72.0" y="218" font-size="22" fill="#007460" font-weight="700">Carrier and peripherals</text>
+<rect x="420" y="181" width="758" height="553" rx="23" fill="#e9f1fa" stroke="#99b4ce" stroke-width="2"/>
+<text x="442.0" y="218" font-size="22" fill="#1760ac" font-weight="700">ESP-IDF firmware</text>
+<rect x="1225" y="181" width="365" height="553" rx="23" fill="#e9f1fa" stroke="#99b4ce" stroke-width="2"/>
+<text x="1247.0" y="218" font-size="22" fill="#6743a5" font-weight="700">Xiaozhi cloud services</text>
+<polyline fill="none" stroke="#007460" stroke-width="4" stroke-linejoin="round" points="351,301 442,301"/>
+<polygon fill="#007460" points="442,301 430.6737620787507,309.22899353209465 430.6737620787507,292.77100646790535"/>
+<polyline fill="none" stroke="#1760ac" stroke-width="4" stroke-linejoin="round" points="351,465 442,465"/>
+<polygon fill="#1760ac" points="442,465 430.6737620787507,473.22899353209465 430.6737620787507,456.77100646790535"/>
+<polyline fill="none" stroke="#a14f08" stroke-width="4" stroke-linejoin="round" points="442,635 351,635"/>
+<polygon fill="#a14f08" points="351,635 362.3262379212493,626.7710064679054 362.3262379212493,643.2289935320946"/>
+<polyline fill="none" stroke="#6743a5" stroke-width="4" stroke-linejoin="round" points="1155,449 1247,449"/>
+<polygon fill="#6743a5" points="1247,449 1235.6737620787508,457.22899353209465 1235.6737620787508,440.77100646790535"/>
+<polyline fill="none" stroke="#a14f08" stroke-width="4" stroke-linejoin="round" points="1247,482 1155,482"/>
+<polygon fill="#a14f08" points="1155,482 1166.3262379212492,473.77100646790535 1166.3262379212492,490.22899353209465"/>
+<polyline fill="none" stroke="#1760ac" stroke-width="4" stroke-linejoin="round" points="799,364 799,402"/>
+<polygon fill="#1760ac" points="799,402 790.7710064679054,390.6737620787507 807.2289935320946,390.6737620787507"/>
+<polyline fill="none" stroke="#a14f08" stroke-width="4" stroke-linejoin="round" points="799,528 799,566"/>
+<polygon fill="#a14f08" points="799,566 790.7710064679054,554.6737620787508 807.2289935320946,554.6737620787508"/>
+<rect x="75" y="244" width="279" height="126" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="72" y="238" width="279" height="126" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="87" y="255" width="6" height="24" rx="3" fill="#007460" stroke="none" stroke-width="1"/>
+<text x="105.0" y="278" font-size="24" fill="#112e49" font-weight="700">Carrier buttons</text>
+<text x="92.0" y="315" font-size="18" fill="#354e68" font-weight="400">MCP23017 I/O expander</text>
+<text x="92.0" y="342" font-size="18" fill="#354e68" font-weight="400">Hold PTT, release to send</text>
+<rect x="75" y="408" width="279" height="126" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="72" y="402" width="279" height="126" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="87" y="419" width="6" height="24" rx="3" fill="#1760ac" stroke="none" stroke-width="1"/>
+<text x="105.0" y="442" font-size="24" fill="#112e49" font-weight="700">INMP441 mic</text>
+<text x="92.0" y="479" font-size="18" fill="#354e68" font-weight="400">I²S sampling</text>
+<text x="92.0" y="506" font-size="18" fill="#354e68" font-weight="400">Mic audio to ESP32-S3</text>
+<rect x="75" y="572" width="279" height="140" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="72" y="566" width="279" height="140" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="87" y="583" width="6" height="24" rx="3" fill="#a14f08" stroke="none" stroke-width="1"/>
+<text x="105.0" y="606" font-size="24" fill="#112e49" font-weight="700">TFT and speaker</text>
+<text x="92.0" y="643" font-size="18" fill="#354e68" font-weight="400">ST7735S status and captions</text>
+<text x="92.0" y="670" font-size="18" fill="#354e68" font-weight="400">MAX98357A speaker amp</text>
+<rect x="445" y="244" width="713" height="126" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="442" y="238" width="713" height="126" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="457" y="255" width="6" height="24" rx="3" fill="#007460" stroke="none" stroke-width="1"/>
+<text x="475.0" y="278" font-size="24" fill="#112e49" font-weight="700">Start a conversation</text>
+<text x="462.0" y="315" font-size="18" fill="#354e68" font-weight="400">Press PTT or use the local WakeNet wake word.</text>
+<text x="462.0" y="342" font-size="18" fill="#354e68" font-weight="400">Continuous mode manages follow-up recording and interruptions.</text>
+<rect x="445" y="408" width="713" height="126" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="442" y="402" width="713" height="126" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="457" y="419" width="6" height="24" rx="3" fill="#1760ac" stroke="none" stroke-width="1"/>
+<text x="475.0" y="442" font-size="24" fill="#112e49" font-weight="700">Audio capture and transmission</text>
+<text x="462.0" y="479" font-size="18" fill="#354e68" font-weight="400">PCM samples → Opus encoder → WebSocket transmit queue</text>
+<text x="462.0" y="506" font-size="18" fill="#354e68" font-weight="400">Exchange audio and conversation events over Wi-Fi.</text>
+<rect x="445" y="572" width="713" height="140" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="442" y="566" width="713" height="140" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="457" y="583" width="6" height="24" rx="3" fill="#a14f08" stroke="none" stroke-width="1"/>
+<text x="475.0" y="606" font-size="24" fill="#112e49" font-weight="700">Process the reply</text>
+<text x="462.0" y="643" font-size="18" fill="#354e68" font-weight="400">Decoded audio → I²S speaker · Text → TFT pages and web UI</text>
+<text x="462.0" y="670" font-size="18" fill="#354e68" font-weight="400">Manage auto-listening during playback. Press PTT to interrupt.</text>
+<rect x="1250" y="244" width="321" height="126" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="1247" y="238" width="321" height="126" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="1262" y="255" width="6" height="24" rx="3" fill="#6743a5" stroke="none" stroke-width="1"/>
+<text x="1280.0" y="278" font-size="24" fill="#112e49" font-weight="700">Device activation</text>
+<text x="1267.0" y="315" font-size="18" fill="#354e68" font-weight="400">Get connection settings.</text>
+<text x="1267.0" y="342" font-size="18" fill="#354e68" font-weight="400">Pair and connect securely.</text>
+<rect x="1250" y="408" width="321" height="126" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="1247" y="402" width="321" height="126" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="1262" y="419" width="6" height="24" rx="3" fill="#6743a5" stroke="none" stroke-width="1"/>
+<text x="1280.0" y="442" font-size="24" fill="#112e49" font-weight="700">Speech and dialogue</text>
+<text x="1267.0" y="479" font-size="18" fill="#354e68" font-weight="400">Receive Opus audio and events.</text>
+<text x="1267.0" y="506" font-size="18" fill="#354e68" font-weight="400">Return text and speech.</text>
+<rect x="1250" y="572" width="321" height="140" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="1247" y="566" width="321" height="140" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="1262" y="583" width="6" height="24" rx="3" fill="#6743a5" stroke="none" stroke-width="1"/>
+<text x="1280.0" y="606" font-size="24" fill="#112e49" font-weight="700">Tool calls</text>
+<text x="1267.0" y="643" font-size="18" fill="#354e68" font-weight="400">Device MCP: RGB lighting</text>
+<text x="1267.0" y="670" font-size="18" fill="#354e68" font-weight="400">LAN PC: email service</text>
+<polyline fill="none" stroke="#6743a5" stroke-width="4" stroke-linejoin="round" points="1407,364 1407,402"/>
+<polygon fill="#6743a5" points="1407,402 1398.7710064679054,390.6737620787507 1415.2289935320946,390.6737620787507"/>
+<polyline fill="none" stroke="#6743a5" stroke-width="4" stroke-linejoin="round" points="1407,528 1407,566"/>
+<polygon fill="#6743a5" points="1407,566 1398.7710064679054,554.6737620787508 1415.2289935320946,554.6737620787508"/>
+<rect x="50" y="768" width="1540" height="148" rx="23" fill="#e9f1fa" stroke="#99b4ce" stroke-width="2"/>
+<text x="72.0" y="805" font-size="22" fill="#6743a5" font-weight="700">Optional extensions</text>
+<rect x="75" y="822" width="724" height="84" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="72" y="816" width="724" height="84" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="87" y="833" width="6" height="24" rx="3" fill="#007460" stroke="none" stroke-width="1"/>
+<text x="105.0" y="856" font-size="24" fill="#112e49" font-weight="700">Device peripherals</text>
+<text x="92.0" y="893" font-size="18" fill="#354e68" font-weight="400">RGB effects · USB UVC camera preview and snapshots</text>
+<rect x="824" y="822" width="747" height="84" rx="15" fill="#d4e3f1" stroke="none" stroke-width="1"/>
+<rect x="821" y="816" width="747" height="84" rx="15" fill="#ffffff" stroke="#99b4ce" stroke-width="2"/>
+<rect x="836" y="833" width="6" height="24" rx="3" fill="#6743a5" stroke="none" stroke-width="1"/>
+<text x="854.0" y="856" font-size="24" fill="#112e49" font-weight="700">PC on the local network</text>
+<text x="841.0" y="893" font-size="18" fill="#354e68" font-weight="400">Python email service · Review drafts on the TFT and confirm before sending</text>
+<polyline fill="none" stroke="#99b4ce" stroke-width="2" stroke-linejoin="round" points="52,939 1588,939"/>
+<polyline fill="none" stroke="#007460" stroke-width="4" stroke-linejoin="round" points="60,981 98,981"/>
+<polygon fill="#007460" points="98,981 86.67376207875074,989.2289935320946 86.67376207875074,972.7710064679054"/>
+<text x="110.0" y="988.5" font-size="18" fill="#354e68" font-weight="400">Hardware</text>
+<polyline fill="none" stroke="#1760ac" stroke-width="4" stroke-linejoin="round" points="274,981 312,981"/>
+<polygon fill="#1760ac" points="312,981 300.6737620787507,989.2289935320946 300.6737620787507,972.7710064679054"/>
+<text x="324.0" y="988.5" font-size="18" fill="#354e68" font-weight="400">Audio encoding</text>
+<polyline fill="none" stroke="#6743a5" stroke-width="4" stroke-linejoin="round" points="488,981 526,981"/>
+<polygon fill="#6743a5" points="526,981 514.6737620787508,989.2289935320946 514.6737620787508,972.7710064679054"/>
+<text x="538.0" y="988.5" font-size="18" fill="#354e68" font-weight="400">Cloud traffic</text>
+<polyline fill="none" stroke="#a14f08" stroke-width="4" stroke-linejoin="round" points="702,981 740,981"/>
+<polygon fill="#a14f08" points="740,981 728.6737620787508,989.2289935320946 728.6737620787508,972.7710064679054"/>
+<text x="752.0" y="988.5" font-size="18" fill="#354e68" font-weight="400">Reply and playback</text>
+<text x="1580" y="988.5" font-size="18" fill="#354e68" font-weight="400" text-anchor="end">Local wake word · Cloud dialogue</text>
+</svg>
